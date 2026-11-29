@@ -1,8 +1,8 @@
 class Claudedot < Formula
   desc "Claude environment sync — cross-machine config and history via git"
   homepage "https://github.com/bpeterme/claudedot"
-  url "https://github.com/bpeterme/claudedot/archive/refs/tags/2026.11.24.0.tar.gz"
-  sha256 "477670ec7a94e2018e83384377b50634fe256d43c4cbcaca348321baad5e8050"
+  url "https://github.com/bpeterme/claudedot/archive/refs/tags/2026.11.29.0.tar.gz"
+  sha256 "811fe5b4ab598232613d86f4d3f6cff86732339b4ea7982c894d713f36c82e84"
   license "MIT"
 
   head "https://github.com/bpeterme/claudedot.git", branch: "dev"
